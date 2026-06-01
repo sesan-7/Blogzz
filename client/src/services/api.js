@@ -1,7 +1,12 @@
 import axios from 'axios';
 
 // Determine backend API URL (fallback to localhost:5000 for development)
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+let baseApiUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+if (baseApiUrl && !baseApiUrl.endsWith('/api') && !baseApiUrl.endsWith('/api/')) {
+  baseApiUrl = baseApiUrl.endsWith('/') ? `${baseApiUrl}api` : `${baseApiUrl}/api`;
+}
+
+const API_URL = baseApiUrl;
 
 const api = axios.create({
   baseURL: API_URL,
