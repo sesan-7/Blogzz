@@ -1,0 +1,11 @@
+[
+  {
+    "_id": "user_john_id_2222222222222",
+    "name": "John Developer",
+    "email": "john@blogapp.com",
+    "password": "$2a$10$cmJdNHmuIXAezD260jhby.JLEWKv8c8YUGEaz6jw2r6nS3fKh8ZFG",
+    "bio": "Full Stack Engineer with 8+ years of experience building scalable Javascript architectures. Core React contributor.",
+    "profileImage": "/uploads/default-avatar.png",
+    "createdAt": "2026-05-12T06:32:57.738Z"
+  }
+]

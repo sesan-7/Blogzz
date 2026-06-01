@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "post_seed_id_1",
+    "title": "The Future of Web Development in the Age of AI",
+    "content": "<h2>How AI Is Changing the Game for Developers</h2>\n      <p>The landscape of web development is evolving at an unprecedented pace. With generative AI tools like GitHub Copilot, ChatGPT, and deep learning agents, developers are writing code faster, debugging smarter, and automating routine operations. But what does this mean for the future of the profession?</p>\n      \n      <h3>1. Automated Scaffolding & Code Generation</h3>\n      <p>We are moving from manual boilerplate writing to high-level prompting and custom template generation. While syntax writing is becoming automated, the core skill of a developer is shifting towards software architecture, security auditing, and systems integration.</p>\n\n      <h3>2. Intelligent UX & Client-Side Logic</h3>\n      <p>AI is not just writing the websites; it is running on them. Modern web applications are embedding client-side model inferences, personalized user flows, and real-time contextual feedback directly in the browser.</p>\n\n      <blockquote>\"The web of tomorrow will not just be interactive; it will be highly intuitive and fully personalized.\"</blockquote>\n\n      <p>As web developers, the best way to secure your career is to embrace these AI tools as superchargers, leveraging them to build more creative, reliable, and premium applications.</p>",
+    "category": "Web Development",
+    "featuredImage": "/uploads/seeded-blog-banner.png",
+    "author": "user_john_id_2222222222222",
+    "createdAt": "2026-05-27T06:32:57.738Z",
+    "updatedAt": "2026-05-27T06:32:57.738Z"
+  }
+]

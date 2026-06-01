@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Crisp Light Theme variables */
+  --color-indigo-600: #09090b;
+  --color-indigo-500: #18181b;
+  --color-indigo-400: #27272a;
+  
+  --color-slate-950: #ffffff;
+  --color-slate-900: #fafafa;
+  --color-slate-800: #f4f4f5;
+  --color-slate-700: #e4e4e7;
+  --color-slate-600: #a1a1aa;
+  --color-slate-500: #71717a;
+  --color-slate-400: #52525b;
+  --color-slate-300: #3f3f46;
+  --color-slate-200: #18181b;
+  --color-slate-100: #09090b;
+}
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fafafa;
+  color: #09090b;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: #09090b !important;
+}
+
+p, span, li, td, th {
+  color: #27272a;
+}
+
+/* Custom scrollbar for modern visual premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fafafa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e4e4e7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4d4d8;
+}
+
+/* Custom Selection styling */
+::selection {
+  background: rgba(9, 9, 11, 0.05);
+  color: #09090b;
+}
+
+/* Sleek Minimalist Card Panel (No brutalist thick borders or flat black offset shadows) */
+.glassmorphism {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid #e4e4e7 !important;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03) !important;
+  border-radius: 12px !important;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glassmorphism:hover {
+  border-color: #d4d4d8 !important;
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.06) !important;
+  transform: translateY(-1px);
+}
+
+.text-gradient {
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: unset !important;
+  color: #09090b !important;
+}
+
+.text-gradient-cyan {
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: unset !important;
+  color: #09090b !important;
+}
+
+/* Input Elements styling - Standard Clean Borders */
+input, select, textarea {
+  background-color: #ffffff !important;
+  color: #09090b !important;
+  border: 1px solid #e4e4e7 !important;
+  border-radius: 12px !important;
+  transition: all 0.15s ease-in-out;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none !important;
+  border-color: #09090b !important;
+  box-shadow: 0 0 0 2px rgba(9, 9, 11, 0.05) !important;
+}
+
+/* Stark Inverted Button - Simple Clean Solid Look (No offset shadows) */
+.glow-btn {
+  position: relative;
+  background: #09090b !important;
+  color: #ffffff !important;
+  border: 1px solid #09090b !important;
+  box-shadow: 0 2px 8px -1px rgba(9, 9, 11, 0.1) !important;
+  border-radius: 12px !important;
+  transition: all 0.15s ease-in-out;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.glow-btn:hover {
+  background: #18181b !important;
+  border-color: #18181b !important;
+  box-shadow: 0 4px 12px -2px rgba(9, 9, 11, 0.15) !important;
+  transform: translateY(-0.5px);
+  color: #ffffff !important;
+}
+
+.glow-btn::after {
+  display: none !important;
+}
+
+/* Editorial Blockquotes inside content */
+blockquote {
+  border-left: 3px solid #e4e4e7 !important;
+  background-color: #f4f4f5 !important;
+  padding: 14px 18px !important;
+  font-style: italic !important;
+  color: #27272a !important;
+  border-radius: 0 8px 8px 0;
+  margin: 20px 0;
+}
+
+/* Custom scrollbars inside horizontal lists */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #e4e4e7;
+  border-radius: 99px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #d4d4d8;
+}
+
+/* General Link color adjustment inside rich texts */
+.prose a {
+  color: #09090b !important;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.prose a:hover {
+  color: #27272a !important;
+}
