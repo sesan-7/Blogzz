@@ -176,7 +176,7 @@ The client app will launch on `http://localhost:5173`. Open this URL in your web
 
 This project includes a comprehensive API test suite located in the [QA - Automation](file:///Users/senabadhysesan/Desktop/blogApp/QA%20-%20Automation) directory. 
 
-*   **Automation Repository Link:** [Blogzz QA Automation on GitHub](https://github.com/sesan-7/Blogzz/tree/main/QA%20-%20Automation)
+*   **Automation Repository Link:** [Blogzz QA Automation on GitHub](https://github.com/sesan-7/Blogzz-API-Test-Automation)
 *   **Detailed QA Documentation:** Refer to the [QA README](file:///Users/senabadhysesan/Desktop/blogApp/QA%20-%20Automation/README.md) for test execution summaries, test plans, test cases, and bug logs.
 
 ### Quick Start: Run API Automation Tests
